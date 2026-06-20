@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Thanh Xuân</title>
+	<link rel="icon" href="images/logo.png">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body> 
+	<header>
+		<div class="tieu_de">
+			<h1 id="text_logo">THANH XUÂN</h1>
+		</div>
+		<audio id="nhac_nen" loop>
+    		<source src="audio/co_hen_voi_thanh_xuan.mp3" type="audio/mpeg"> 
+		</audio>
+		<div class="mini_player">
+		    <button class="nut_chuyen_nhac" id="btn_prev_nhac"><i class="fa-solid fa-backward-step"></i></button>
+
+		    <div class="play_ring" id="vong_tien_do">
+		        <button id="btn_play_mini"><i class="fa-solid fa-play"></i></button>
+		    </div>
+
+		    <button class="nut_chuyen_nhac" id="btn_next_nhac"><i class="fa-solid fa-forward-step"></i></button>
+
+		   <!--  <div class="thong_tin_mini">
+		        <h4 class="ten_bai" id="ten_bai_hien_tai">Kỷ Yếu Thanh Xuân</h4>
+		        <p class="ten_ca_si" id="ca_si_hien_tai">Lớp 12A4</p>
+		    </div> -->
+		    <div class="hanh_dong"><i class="fa-solid fa-heart"></i></div>
+		</div>
+
+	</header>
+	
+	<div class="khung chua-mo"> 
+		<div id="nut_back"><button><i class="fa-solid fa-arrow-left"></i></button></div>
+		<div id="nut_next"><button><i class="fa-solid fa-arrow-right"></i></button></div>
+		
+		<div class="trang_bia">
+			<h1 style="font-size: 45px; color: #2b180d; margin-bottom:5px
+			;font-family: 'Hurricane'">THANH XUÂN</h1>
+			<img id="anh_bia" src="images/anh_mucluc1.png">
+			<p style="font-size: 18px; color: #555;">(2021 - 2024)</p>
+			<button id="btn_mo_sach">Mở<i class="fa-solid fa-book-open"></i></button>
+		</div>
+
+		<p id="text_nen">2021<br>2024</p>
+		<img id="may_bay" src="images/sticker_maybay.png">
+		<div class="khung_ben_trai">
+			<img id="sticker1" src="images/anh_buom1.png">
+			<img id="sticker4" src="images/anh_hoa4.png">
+			
+			<div class="anh_note" id="pic1">
+				<div class="anh_khung"></div>
+				<div class="text_khung"></div>
+			</div>
+			<div class="anh_note" id="pic2">
+				<div class="anh_khung"></div>
+				<div class="text_khung"></div>
+			</div>
+			<div class="anh_note" id="pic3">
+				<div class="anh_khung"></div>
+				<div class="text_khung"></div>
+			</div>
+		</div>
+
+		<div class="khung_ben_phai">
+			<img id="sticker2" src="images/anh_hoa2.png">
+			<img id="sticker3" src="images/anh_sach1.png">
+			
+			<div class="anh_note" id="pic4">
+				<div class="anh_khung"></div>
+				<div class="text_khung"></div>
+			</div>
+			<div class="anh_note" id="pic5">
+				<div class="anh_khung"></div>
+				<div class="text_khung"></div>
+			</div>
+			<div class="anh_note" id="pic6">
+				<div class="anh_khung"></div>
+				<div class="text_khung"></div>
+			</div>
+		</div>
+	</div>
+	<div id="modal_zoom">
+	    <span id="nut_dong_zoom">&times;</span>
+	    <img id="anh_zoom_to" src="" style="display: none;">
+	    <video id="video_zoom_to" src="" controls style="display: none; max-width: 90%; max-height: 90%; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.8);"></video>
+	    <iframe id="iframe_zoom_to" src="about:blank" allow="autoplay" style="display: none; width: 80vw; height: 80vh; border-radius: 10px; border: none; box-shadow: 0 10px 40px rgba(0,0,0,0.8);"></iframe>
+	</div>
+	<script src="script.js"></script>
+
+	<footer>
+		<p id="text_footer">&copy Niên Khóa 2021 - 2024</p>
+		<div><img id="anh_footer" src="images/anh_meo.png" width="100px" height="100px"></div>
+	</footer>
+</body>
+</html>
