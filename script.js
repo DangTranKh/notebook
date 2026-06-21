@@ -609,7 +609,7 @@ nutNext.addEventListener('click', function() {
             dangAnimate = false;
         }, 1050);
     } else {
-        alert('Đang ở trang cuối rồi cha nội!');
+        alert('Đang ở trang cuối rồi người đẹp!');
     }
 });
 
